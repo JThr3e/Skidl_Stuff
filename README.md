@@ -292,6 +292,131 @@ OUT -----------+------+
 - Ensure virtual environment is activated: `./venv/bin/python your_script.py`
 - Verify WSL paths are correct and accessible
 
+## Analyzing Generated Netlists
+
+**Always verify the generated netlist against your expected circuit topology.** Code can look correct but have subtle wiring errors.
+
+### Python Script to Analyze Netlist
+
+```python
+import re
+with open('your_netlist.net', 'r') as f:
+    content = f.read()
+    
+    # Get all components
+    comps = re.findall(r'\(ref "(\w+)"\).*?\(value "([^"]+)"\)', content, re.DOTALL)
+    print('=== COMPONENTS ===')
+    for ref, val in sorted(comps, key=lambda x: (x[1], x[0])):
+        print(f'{ref}: {val}')
+    
+    # Get all nets with their nodes
+    print('\n=== NETS ===')
+    nets = re.findall(r'\(net\s+\(code \d+\).*?\(node.*?\)\s*\)\s*\)', content, re.DOTALL)
+    for n in nets:
+        name_match = re.search(r'\(name "([^"]+)"\)', n)
+        name = name_match.group(1) if name_match else 'unnamed'
+        nodes = re.findall(r'\(ref "(\w+)"\)\s*\(pin "(\d+)"\)', n)
+        print(f'{name}: {nodes}')
+```
+
+### Common Wiring Mistakes
+
+1. **LED in parallel instead of series:** LED connected from transistor drain to GND bypasses the transistor entirely. Current flows VCC→R→LED→GND when transistor is OFF, not through transistor.
+
+2. **Inverter with extra transistor:** A simple NMOS inverter only needs 1 transistor + 1 pull-up resistor. Two transistors in series creates a source-follower, not an inverter.
+
+3. **Forgetting pull-up resistors on AOI/NOR gates:** The output node needs a pull-up resistor to VCC for the output to go HIGH when all pull-down transistors are OFF.
+
+## Circuit Design Patterns
+
+### NMOS Inverter (1 transistor)
+```
+VCC → R → OUT
+         |
+        Q1 (NMOS)
+         |
+        GND
+```
+- Input HIGH → Q1 ON → OUT LOW
+- Input LOW → Q1 OFF → OUT HIGH (via R)
+
+### NMOS AND Gate (2 transistors in series)
+```
+VCC → R → OUT
+         |
+        Q1
+         |
+        Q2
+         |
+        GND
+```
+- Both inputs HIGH → both ON → OUT LOW
+- Either input LOW → corresponding transistor OFF → OUT HIGH
+
+### NMOS OR Gate (2 transistors in parallel)
+```
+VCC → R → OUT
+         |
+    Q1 --+-- Q2
+    |         |
+   GND      GND
+```
+- Either input HIGH → corresponding transistor ON → OUT LOW
+- Both inputs LOW → both OFF → OUT HIGH
+
+### AOI22 Gate (AND-OR-INVERT)
+Two AND branches in parallel, feeding a common node:
+```
+         R (pull-up)
+VCC ---------+
+             |
+     +-------+-------+
+     |               |
+    Q1-D            Q3-D
+    Q1-S            Q3-S
+     |               |
+    Q2-D            Q4-D
+     |               |
+    GND            GND
+```
+- AOI22_OUT = NOT( (A AND B) OR (C AND D) )
+- When either (A&B) HIGH or (C&D) HIGH → corresponding branch conducts → AOI22_OUT LOW
+- Otherwise → AOI22_OUT HIGH (via pull-up)
+
+### D Latch Structure
+```
+EN ──→ Inverter1 ──→ NOT_EN ──┐
+                              │
+DATA ──┬──→ AOI22 ──→ AOI22_OUT ──→ Inverter2 ──→ OUT
+       │       ↑                    ↑
+       │       │                    │
+OUT ───┴───────┘                    │
+   (feedback)                       │
+                                    │
+       GND ←────────────────────────┘
+```
+
+### LED Current Direction
+```
+Current flows: VCC → R → LED_Anode → LED_Cathode → GND
+```
+For the LED to light, current must enter the anode (Pin 2) and exit the cathode (Pin 1).
+
+## Key Symbol Pin Definitions
+
+### 2N7000 NMOS
+- Pin 1 = S (Source)
+- Pin 2 = G (Gate)
+- Pin 3 = D (Drain)
+
+### Generic LED (Device:LED)
+- Pin 1 = K (Cathode) - connects to GND for current sink
+- Pin 2 = A (Anode) - connects to current source
+
+### Generic Resistor (Device:R)
+- Pin 1 and Pin 2 are the two terminals
+- No polarity (either direction works)
+
 ## Useful Resources
 
 - SKiDL GitHub: https://github.com/xesscorp/skidl

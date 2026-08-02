@@ -386,7 +386,6 @@ VCC ---------+
 - AOI22_OUT = NOT( (A AND B) OR (C AND D) )
 - When either (A&B) HIGH or (C&D) HIGH → corresponding branch conducts → AOI22_OUT LOW
 - Otherwise → AOI22_OUT HIGH (via pull-up)
-- Equivalent to: NOR( NAND(A,B), NAND(C,D) )
 
 ### D Latch Structure
 ```

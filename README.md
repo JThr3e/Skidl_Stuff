@@ -340,7 +340,7 @@ VCC → R → OUT
 - Input HIGH → Q1 ON → OUT LOW
 - Input LOW → Q1 OFF → OUT HIGH (via R)
 
-### NMOS AND Gate (2 transistors in series)
+### NMOS NAND Gate (2 transistors in series)
 ```
 VCC → R → OUT
          |
@@ -352,8 +352,9 @@ VCC → R → OUT
 ```
 - Both inputs HIGH → both ON → OUT LOW
 - Either input LOW → corresponding transistor OFF → OUT HIGH
+- Logic: OUT = NOT(A AND B) [NAND]
 
-### NMOS OR Gate (2 transistors in parallel)
+### NMOS NOR Gate (2 transistors in parallel)
 ```
 VCC → R → OUT
          |
@@ -363,9 +364,12 @@ VCC → R → OUT
 ```
 - Either input HIGH → corresponding transistor ON → OUT LOW
 - Both inputs LOW → both OFF → OUT HIGH
+- Logic: OUT = NOT(A OR B) [NOR]
+
+**Note:** These are NMOS pull-down networks. True AND/OR gates require complementary CMOS structures (pMOS pull-up + nMOS pull-down).
 
 ### AOI22 Gate (AND-OR-INVERT)
-Two AND branches in parallel, feeding a common node:
+Two NAND branches in parallel, feeding a common node:
 ```
          R (pull-up)
 VCC ---------+
@@ -382,6 +386,7 @@ VCC ---------+
 - AOI22_OUT = NOT( (A AND B) OR (C AND D) )
 - When either (A&B) HIGH or (C&D) HIGH → corresponding branch conducts → AOI22_OUT LOW
 - Otherwise → AOI22_OUT HIGH (via pull-up)
+- Equivalent to: NOR( NAND(A,B), NAND(C,D) )
 
 ### D Latch Structure
 ```

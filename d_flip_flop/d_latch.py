@@ -75,22 +75,30 @@ def d_latch(EN, DATA, OUT, VCC, GND):
     inv2 = inverter(AOI22_OUT, OUT, VCC, GND)
     aoi = aoi22(EN, DATA, NOT_EN, OUT, AOI22_OUT, VCC, GND)
 
+@SubCircuit
+def d_flip_flop(D, CLK, Q, VCC, GND):
+    NOT_CLK = Net("NOT_CLK")
+    LATCH1_OUT = Net("LATCH1_OUT")
+    inv = inverter(CLK, NOT_CLK, VCC, GND)
+    latch1 = d_latch(CLK, D, LATCH1_OUT, VCC, GND)
+    latch2 = d_latch(NOT_CLK, LATCH1_OUT, Q, VCC, GND)
+
 conn = Conn_lib["Conn_01x10"]()
 conn.footprint = "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical"
 
 VCC = Net("VCC")
 GND = Net("GND")
-EN = Net("EN")
-DATA = Net("DATA")
-OUT = Net("OUT")
+D = Net("D")
+CLK = Net("CLK")
+Q = Net("Q")
 
-latch = d_latch(EN, DATA, OUT, VCC, GND)
-ind = indicator(OUT, VCC, GND)
+ff = d_flip_flop(D, CLK, Q, VCC, GND)
+ind = indicator(Q, VCC, GND)
 
 conn[1] += VCC
 conn[2] += GND
-conn[3] += EN
-conn[4] += DATA
-conn[5] += OUT
+conn[3] += CLK
+conn[4] += D
+conn[5] += Q
 
 generate_netlist()

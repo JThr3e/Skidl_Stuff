@@ -2,12 +2,12 @@
   (version "D")
   (design
     (source "d_latch.py")
-    (date "08/01/2026 09:47 PM")
+    (date "08/01/2026 09:52 PM")
     (tool "SKiDL (2.3.0)")
     (sheet
       (number 1)
-      (name "/inverter1/")
-      (tstamps "/85489283-3cc7-5f08-9cbe-c713b56962ea/")
+      (name "/d_latch1/inverter1/")
+      (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/85489283-3cc7-5f08-9cbe-c713b56962ea/")
       (title_block
         (title)
         (company)
@@ -43,43 +43,6 @@
           (value ""))))
     (sheet
       (number 2)
-      (name "/aoi22_1/")
-      (tstamps "/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/")
-      (title_block
-        (title)
-        (company)
-        (rev)
-        (date)
-        (source "d_latch.py")
-        (comment
-          (number "1")
-          (value ""))
-        (comment
-          (number "2")
-          (value ""))
-        (comment
-          (number "3")
-          (value ""))
-        (comment
-          (number "4")
-          (value ""))
-        (comment
-          (number "5")
-          (value ""))
-        (comment
-          (number "6")
-          (value ""))
-        (comment
-          (number "7")
-          (value ""))
-        (comment
-          (number "8")
-          (value ""))
-        (comment
-          (number "9")
-          (value ""))))
-    (sheet
-      (number 3)
       (name "/indicator1/")
       (tstamps "/08643eeb-1939-5251-aaa9-5b770d1bd12d/")
       (title_block
@@ -116,9 +79,46 @@
           (number "9")
           (value ""))))
     (sheet
+      (number 3)
+      (name "/d_latch1/")
+      (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "d_latch.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
       (number 4)
-      (name "/inverter2/")
-      (tstamps "/8b658cdf-3a7b-54ca-bf57-067918f38093/")
+      (name "/d_latch1/aoi22_1/")
+      (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/")
       (title_block
         (title)
         (company)
@@ -154,6 +154,43 @@
           (value ""))))
     (sheet
       (number 5)
+      (name "/d_latch1/inverter2/")
+      (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/8b658cdf-3a7b-54ca-bf57-067918f38093/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "d_latch.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 6)
       (name "/")
       (tstamps "/")
       (title_block
@@ -203,7 +240,7 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "maX5c1TSrs")
+          (name "SKiDL Tag") "NzSHoCoLJR")
         (field
           (name "SKiDL Line") "d_latch.py:62"))
       (libsource
@@ -213,7 +250,7 @@
         (names "/indicator1/")
         (tstamps "/08643eeb-1939-5251-aaa9-5b770d1bd12d/"))
       (component_classes)
-      (tstamps "35b7b7c1-7782-5c41-b002-10da970095d0"))
+      (tstamps "8a02703e-a973-5680-a2c8-1adefb125517"))
     (comp
       (ref "J1")
       (value "Conn_01x10")
@@ -227,9 +264,9 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "Re_ILOmYFC")
+          (name "SKiDL Tag") "WqdozbUcpT")
         (field
-          (name "SKiDL Line") "d_latch.py:70"))
+          (name "SKiDL Line") "d_latch.py:78"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Connector_Generic.kicad_sym")
         (part "Conn_01x10"))
@@ -237,7 +274,7 @@
         (names "/")
         (tstamps "/"))
       (component_classes)
-      (tstamps "328328dc-941b-574e-a4b9-59d711cef8ec"))
+      (tstamps "cb325454-a9da-529f-85d5-7098cbd22413"))
     (comp
       (ref "Q1")
       (value "2N7000")
@@ -251,17 +288,17 @@
         (field
           (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
         (field
-          (name "SKiDL Tag") "Df4qeW5WAx")
+          (name "SKiDL Tag") "QpxjWmlAvc")
         (field
           (name "SKiDL Line") "d_latch.py:21"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
         (part "2N7000"))
       (sheetpath
-        (names "/inverter1/")
-        (tstamps "/85489283-3cc7-5f08-9cbe-c713b56962ea/"))
+        (names "/d_latch1/inverter1/")
+        (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/85489283-3cc7-5f08-9cbe-c713b56962ea/"))
       (component_classes)
-      (tstamps "f73dba88-294d-58c8-ad8b-badaaa582956"))
+      (tstamps "666f5d2d-74a4-5cc2-9941-b129c260c1bf"))
     (comp
       (ref "Q2")
       (value "2N7000")
@@ -275,17 +312,17 @@
         (field
           (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
         (field
-          (name "SKiDL Tag") "6Au8782E9j")
+          (name "SKiDL Tag") "xZVHnGXkVa")
         (field
           (name "SKiDL Line") "d_latch.py:21"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
         (part "2N7000"))
       (sheetpath
-        (names "/inverter2/")
-        (tstamps "/8b658cdf-3a7b-54ca-bf57-067918f38093/"))
+        (names "/d_latch1/inverter2/")
+        (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/8b658cdf-3a7b-54ca-bf57-067918f38093/"))
       (component_classes)
-      (tstamps "6c5733f1-fe35-5de3-af23-4907d9e66a60"))
+      (tstamps "b9cc7a0f-4e13-5baf-b357-6f9f1cd976d8"))
     (comp
       (ref "Q3")
       (value "2N7000")
@@ -299,17 +336,17 @@
         (field
           (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
         (field
-          (name "SKiDL Tag") "PMewxlx3bb")
+          (name "SKiDL Tag") "U0rANqFnoP")
         (field
           (name "SKiDL Line") "d_latch.py:36"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
         (part "2N7000"))
       (sheetpath
-        (names "/aoi22_1/")
-        (tstamps "/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
+        (names "/d_latch1/aoi22_1/")
+        (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
       (component_classes)
-      (tstamps "b29857cc-641a-52c5-8d66-922257eaa821"))
+      (tstamps "4880e065-4fd5-5f79-b3ca-6b2c9435329d"))
     (comp
       (ref "Q4")
       (value "2N7000")
@@ -323,17 +360,17 @@
         (field
           (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
         (field
-          (name "SKiDL Tag") "y_B7QZowtj")
+          (name "SKiDL Tag") "EH0W_6M3a7")
         (field
           (name "SKiDL Line") "d_latch.py:38"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
         (part "2N7000"))
       (sheetpath
-        (names "/aoi22_1/")
-        (tstamps "/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
+        (names "/d_latch1/aoi22_1/")
+        (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
       (component_classes)
-      (tstamps "da49f193-2055-54bf-98be-d07f31455823"))
+      (tstamps "1f1bd661-db26-5ebb-89ee-ad464f63bcd3"))
     (comp
       (ref "Q5")
       (value "2N7000")
@@ -347,17 +384,17 @@
         (field
           (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
         (field
-          (name "SKiDL Tag") "6DwEqK322D")
+          (name "SKiDL Tag") "4bpMTqLVD9")
         (field
           (name "SKiDL Line") "d_latch.py:40"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
         (part "2N7000"))
       (sheetpath
-        (names "/aoi22_1/")
-        (tstamps "/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
+        (names "/d_latch1/aoi22_1/")
+        (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
       (component_classes)
-      (tstamps "9fa4fe2a-3284-5ee5-a71f-ca4003524fac"))
+      (tstamps "38339bb8-25b8-5079-80a5-8fc29565d1a3"))
     (comp
       (ref "Q6")
       (value "2N7000")
@@ -371,17 +408,17 @@
         (field
           (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
         (field
-          (name "SKiDL Tag") "vGqBX1I3WS")
+          (name "SKiDL Tag") "zrm48IjA6b")
         (field
           (name "SKiDL Line") "d_latch.py:42"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
         (part "2N7000"))
       (sheetpath
-        (names "/aoi22_1/")
-        (tstamps "/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
+        (names "/d_latch1/aoi22_1/")
+        (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
       (component_classes)
-      (tstamps "b96e1af3-966e-51d3-add2-4b9554f70085"))
+      (tstamps "baf430b4-a458-5acc-9091-76a6df41a842"))
     (comp
       (ref "Q7")
       (value "2N7000")
@@ -395,7 +432,7 @@
         (field
           (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
         (field
-          (name "SKiDL Tag") "mWmD34LSdq")
+          (name "SKiDL Tag") "cy7NbGU478")
         (field
           (name "SKiDL Line") "d_latch.py:60"))
       (libsource
@@ -405,7 +442,7 @@
         (names "/indicator1/")
         (tstamps "/08643eeb-1939-5251-aaa9-5b770d1bd12d/"))
       (component_classes)
-      (tstamps "82ada7f0-6596-577b-8dc6-90bc31b9cda3"))
+      (tstamps "d960176d-ddef-552d-b54c-07964a16e6a3"))
     (comp
       (ref "R1")
       (value "1k")
@@ -419,17 +456,17 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "2kZSWl4Roj")
+          (name "SKiDL Tag") "LeEJCu_uVy")
         (field
           (name "SKiDL Line") "d_latch.py:18"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Device.kicad_sym")
         (part "R"))
       (sheetpath
-        (names "/inverter1/")
-        (tstamps "/85489283-3cc7-5f08-9cbe-c713b56962ea/"))
+        (names "/d_latch1/inverter1/")
+        (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/85489283-3cc7-5f08-9cbe-c713b56962ea/"))
       (component_classes)
-      (tstamps "d0fc0964-d824-532d-aab6-fea5b14da648"))
+      (tstamps "3a622ad1-71eb-529d-a4c0-161594565feb"))
     (comp
       (ref "R2")
       (value "1k")
@@ -443,17 +480,17 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "iiI_V0I0Ho")
+          (name "SKiDL Tag") "JMp7LMtSSH")
         (field
           (name "SKiDL Line") "d_latch.py:18"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Device.kicad_sym")
         (part "R"))
       (sheetpath
-        (names "/inverter2/")
-        (tstamps "/8b658cdf-3a7b-54ca-bf57-067918f38093/"))
+        (names "/d_latch1/inverter2/")
+        (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/8b658cdf-3a7b-54ca-bf57-067918f38093/"))
       (component_classes)
-      (tstamps "97e95a7a-942b-5c2c-bb33-79c6cd5d0bbe"))
+      (tstamps "1523c9a3-0191-568d-849e-d187b4e82290"))
     (comp
       (ref "R3")
       (value "1k")
@@ -467,17 +504,17 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "JGsNhctfsW")
+          (name "SKiDL Tag") "l7ZaAZrT_W")
         (field
           (name "SKiDL Line") "d_latch.py:31"))
       (libsource
         (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Device.kicad_sym")
         (part "R"))
       (sheetpath
-        (names "/aoi22_1/")
-        (tstamps "/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
+        (names "/d_latch1/aoi22_1/")
+        (tstamps "/ceb8cb2f-fc9a-566e-8f70-1312ef140446/2cb3f55b-7c0b-5c38-9f89-8974e70d0697/"))
       (component_classes)
-      (tstamps "7cf2f3af-c6d5-550c-a878-7d904e6aa3dc"))
+      (tstamps "25d63d26-ef2f-531d-8b18-4721465f66ae"))
     (comp
       (ref "R4")
       (value "1k")
@@ -491,7 +528,7 @@
         (field
           (name "Datasheet") "~")
         (field
-          (name "SKiDL Tag") "eDcTtc7GCw")
+          (name "SKiDL Tag") "CrtNAQuVhs")
         (field
           (name "SKiDL Line") "d_latch.py:57"))
       (libsource
@@ -501,7 +538,7 @@
         (names "/indicator1/")
         (tstamps "/08643eeb-1939-5251-aaa9-5b770d1bd12d/"))
       (component_classes)
-      (tstamps "f493188c-847b-56d7-b89c-94c23f2bf10b")))
+      (tstamps "6d049dc7-5003-5270-a270-3767154c117c")))
   (nets
     (net
       (code 1)

@@ -67,6 +67,14 @@ def indicator(inp, vcc, gnd):
     q["S"] += gnd
     q["G"] += inp
 
+@SubCircuit
+def d_latch(EN, DATA, OUT, VCC, GND):
+    NOT_EN = Net("NOT_EN")
+    AOI22_OUT = Net("AOI22_OUT")
+    inv1 = inverter(EN, NOT_EN, VCC, GND)
+    inv2 = inverter(AOI22_OUT, OUT, VCC, GND)
+    aoi = aoi22(EN, DATA, NOT_EN, OUT, AOI22_OUT, VCC, GND)
+
 conn = Conn_lib["Conn_01x10"]()
 conn.footprint = "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical"
 
@@ -74,13 +82,9 @@ VCC = Net("VCC")
 GND = Net("GND")
 EN = Net("EN")
 DATA = Net("DATA")
-NOT_EN = Net("NOT_EN")
-AOI22_OUT = Net("AOI22_OUT")
 OUT = Net("OUT")
 
-inv1 = inverter(EN, NOT_EN, VCC, GND)
-inv2 = inverter(AOI22_OUT, OUT, VCC, GND)
-aoi = aoi22(EN, DATA, NOT_EN, OUT, AOI22_OUT, VCC, GND)
+latch = d_latch(EN, DATA, OUT, VCC, GND)
 ind = indicator(OUT, VCC, GND)
 
 conn[1] += VCC

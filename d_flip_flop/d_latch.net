@@ -1,0 +1,437 @@
+(export 
+  (version "D")
+  (design
+    (source "aoi22.py")
+    (date "08/01/2026 09:12 PM")
+    (tool "SKiDL (2.3.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "aoi22.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "J1")
+      (value "Conn_01x10")
+      (description "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "VwvVQnWqh3")
+        (field
+          (name "SKiDL Line") "aoi22.py:46"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Connector_Generic.kicad_sym")
+        (part "Conn_01x10"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "04109fa2-8792-527c-8023-d21969e26b49"))
+    (comp
+      (ref "Q1")
+      (value "2N7000")
+      (description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+      (footprint "Package_TO_SOT_THT:TO-92_Inline")
+      (fields
+        (field
+          (name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+        (field
+          (name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+        (field
+          (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
+        (field
+          (name "SKiDL Tag") "enMJCFnZHK")
+        (field
+          (name "SKiDL Line") "aoi22.py:28"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
+        (part "2N7000"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "7862ab01-d31e-55f7-888a-fdc128a702f7"))
+    (comp
+      (ref "Q2")
+      (value "2N7000")
+      (description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+      (footprint "Package_TO_SOT_THT:TO-92_Inline")
+      (fields
+        (field
+          (name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+        (field
+          (name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+        (field
+          (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
+        (field
+          (name "SKiDL Tag") "TwfOG9ta0_")
+        (field
+          (name "SKiDL Line") "aoi22.py:31"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
+        (part "2N7000"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "9d6ab095-6bbb-5fa6-ae42-4fa5e82d2aec"))
+    (comp
+      (ref "Q3")
+      (value "2N7000")
+      (description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+      (footprint "Package_TO_SOT_THT:TO-92_Inline")
+      (fields
+        (field
+          (name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+        (field
+          (name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+        (field
+          (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
+        (field
+          (name "SKiDL Tag") "bqrtVlIv9K")
+        (field
+          (name "SKiDL Line") "aoi22.py:34"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
+        (part "2N7000"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "0fdcd1f1-0425-5b41-8a25-5250e4c36129"))
+    (comp
+      (ref "Q4")
+      (value "2N7000")
+      (description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+      (footprint "Package_TO_SOT_THT:TO-92_Inline")
+      (fields
+        (field
+          (name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+        (field
+          (name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+        (field
+          (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
+        (field
+          (name "SKiDL Tag") "1eH5NRUZio")
+        (field
+          (name "SKiDL Line") "aoi22.py:37"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
+        (part "2N7000"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "0dd4e552-07f5-537d-9445-de92d02f9c5c"))
+    (comp
+      (ref "Q5")
+      (value "2N7000")
+      (description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+      (footprint "Package_TO_SOT_THT:TO-92_Inline")
+      (fields
+        (field
+          (name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+        (field
+          (name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+        (field
+          (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
+        (field
+          (name "SKiDL Tag") "Hs9Z4mqEES")
+        (field
+          (name "SKiDL Line") "aoi22.py:40"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
+        (part "2N7000"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "d4764c37-a438-54f1-b6c2-65175cd5d8ec"))
+    (comp
+      (ref "Q6")
+      (value "2N7000")
+      (description "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+      (footprint "Package_TO_SOT_THT:TO-92_Inline")
+      (fields
+        (field
+          (name "Description") "0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92")
+        (field
+          (name "Footprint") "Package_TO_SOT_THT:TO-92_Inline")
+        (field
+          (name "Datasheet") "https://www.vishay.com/docs/70226/70226.pdf")
+        (field
+          (name "SKiDL Tag") "VutVkx4aJ0")
+        (field
+          (name "SKiDL Line") "aoi22.py:43"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Transistor_FET.kicad_sym")
+        (part "2N7000"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "4db05ef0-1dc4-5c92-9d56-6280a0d454fe"))
+    (comp
+      (ref "R1")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "WVXQLAeVkM")
+        (field
+          (name "SKiDL Line") "aoi22.py:16"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Device.kicad_sym")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b8eda093-cd7a-524f-892b-3f60b0d95541"))
+    (comp
+      (ref "R2")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "yrz8Rzuoq2")
+        (field
+          (name "SKiDL Line") "aoi22.py:20"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Device.kicad_sym")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "ddba4072-2781-5030-9382-aaa37b477510"))
+    (comp
+      (ref "R3")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "se_SbXXsBX")
+        (field
+          (name "SKiDL Line") "aoi22.py:24"))
+      (libsource
+        (lib "/mnt/c/Program Files/KiCad/9.0/share/kicad/symbols/Device.kicad_sym")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "64d22b83-888a-5d91-b017-51c40ea5c92d")))
+  (nets
+    (net
+      (code 1)
+      (name "AOI22_OUT")
+      (class "Default")
+      (node
+        (ref "Q2")
+        (pin "2")
+        (pintype "INPUT"))
+      (node
+        (ref "Q3")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q5")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R3")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 2)
+      (name "DATA")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q4")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 3)
+      (name "EN")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "2")
+        (pintype "INPUT"))
+      (node
+        (ref "Q3")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 4)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q6")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 5)
+      (name "N$1")
+      (class "Default")
+      (node
+        (ref "Q3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q4")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 6)
+      (name "N$2")
+      (class "Default")
+      (node
+        (ref "Q5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q6")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 7)
+      (name "NOT_EN")
+      (class "Default")
+      (node
+        (ref "Q1")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q5")
+        (pin "2")
+        (pintype "INPUT"))
+      (node
+        (ref "R1")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 8)
+      (name "OUT")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q2")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "Q6")
+        (pin "2")
+        (pintype "INPUT"))
+      (node
+        (ref "R2")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 9)
+      (name "VCC")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R3")
+        (pin "1")
+        (pintype "PASSIVE")))))

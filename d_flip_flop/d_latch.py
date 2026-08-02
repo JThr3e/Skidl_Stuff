@@ -52,6 +52,21 @@ def aoi22(A, B, C, D, out, vcc, gnd):
     q4["G"] += D
     q4["S"] += gnd
 
+@SubCircuit
+def indicator(inp, vcc, gnd):
+    res = Device_lib["R"]()
+    res.value = "1k"
+    res.footprint = "Resistor_SMD:R_0805_2012Metric"
+    q = FET_lib["2N7000"]()
+    q.footprint = "Package_TO_SOT_THT:TO-92_Inline"
+    led = Device_lib["LED"]()
+    led.footprint = "LED_THT:LED_D5.0mm"
+    res[1] += vcc
+    res[2] += led[2]
+    led[1] += q["D"]
+    q["S"] += gnd
+    q["G"] += inp
+
 conn = Conn_lib["Conn_01x10"]()
 conn.footprint = "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical"
 
@@ -66,6 +81,7 @@ OUT = Net("OUT")
 inv1 = inverter(EN, NOT_EN, VCC, GND)
 inv2 = inverter(AOI22_OUT, OUT, VCC, GND)
 aoi = aoi22(EN, DATA, NOT_EN, OUT, AOI22_OUT, VCC, GND)
+ind = indicator(OUT, VCC, GND)
 
 conn[1] += VCC
 conn[2] += GND

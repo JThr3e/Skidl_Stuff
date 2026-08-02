@@ -23,4 +23,7 @@ d_latch = SchLib(tool=SKIDL).add_parts(*[
         Part(**{ 'name':'2N7000', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'2N7000'}), 'ref_prefix':'Q', 'fplist':['Package_TO_SOT_THT:TO-92_Inline'], 'footprint':'Package_TO_SOT_THT:TO-92_Inline', 'keywords':'N-Channel MOSFET Logic-Level', 'description':'0.2A Id, 200V Vds, N-Channel MOSFET, 2.6V Logic Level, TO-92', 'datasheet':'https://www.vishay.com/docs/70226/70226.pdf', 'pins':[
             Pin(num='2',name='G',func=pin_types.INPUT,unit=1),
             Pin(num='3',name='D',func=pin_types.PASSIVE,unit=1),
-            Pin(num='1',name='S',func=pin_types.PASSIVE,unit=1)], 'unit_defs':[] })])
+            Pin(num='1',name='S',func=pin_types.PASSIVE,unit=1)], 'unit_defs':[] }),
+        Part(**{ 'name':'LED', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'LED'}), 'ref_prefix':'D', 'fplist':[''], 'footprint':'LED_THT:LED_D5.0mm', 'keywords':'LED diode', 'description':'Light emitting diode', 'datasheet':'~', 'pins':[
+            Pin(num='1',name='K',func=pin_types.PASSIVE,unit=1),
+            Pin(num='2',name='A',func=pin_types.PASSIVE,unit=1)], 'unit_defs':[] })])
